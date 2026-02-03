@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.renaissance.advisoralpha",
+      "sha256_cert_fingerprints": [
+        "CF:14:96:51:B2:86:18:7F:66:E4:A6:70:B4:1A:60:9D:1B:87:69:42",
+        "C0:88:7D:00:E2:35:C4:63:A5:9C:BA:F3:2C:99:4A:7D:9A:EC:F1:17"
+      ]
+    }
+  }
+]
